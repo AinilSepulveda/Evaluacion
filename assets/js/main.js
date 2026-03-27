@@ -193,7 +193,6 @@ function showMessage(text, color) {
     setTimeout(() => toast.addClass("hidden"), 300);
   }, 1800);
 }
-
 document.addEventListener("DOMContentLoaded", function () {
   // Inicializar carousel (Bootstrap 5 usa JS nativo)
   const carouselElement = document.querySelector("#carouselDestacados");
